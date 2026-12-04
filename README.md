@@ -1,4 +1,4 @@
-# 🇿🇦 South African Population Analysis
+# South African Population Analysis
 
 ## Project Overview
 This project explores population data across South Africa's nine provinces using Microsoft Excel. The analysis focuses on population distribution, provincial comparisons and population growth patterns.
